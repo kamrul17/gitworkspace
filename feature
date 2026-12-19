@@ -1,1 +1,1 @@
-feature conflict from cbranch and conflict brancg
+feature conflict from cbranch and conflict branch
